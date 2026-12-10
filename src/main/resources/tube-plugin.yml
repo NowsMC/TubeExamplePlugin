@@ -1,0 +1,12 @@
+# Bukkit-compatible plugins may use plugin.yml, but Tube's native plugin loader
+# expects tube-plugin.yml and may ignore Bukkit-specific metadata fields.
+name: TubeExamplePlugin
+version: 1.0.0
+main: dev.tubeexampleplugin.TubeExamplePlugin
+description: Example plugin using the Tube API
+commands:
+  tubeexample:
+    description: Shows Tube server information
+    usage: /tubeexample
+    aliases:
+      - te
